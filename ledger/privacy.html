@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RamLedger Privacy Policy</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <span class="tag">Last updated: December 1, 2026</span>
+  <h1>RamLedger privacy policy</h1>
+  <p>RamLedger is a private app used by a single household to track its own bills. It is not a public service: only mailboxes belonging to members of that household are ever connected, each by its owner.</p>
+
+  <h2>What RamLedger accesses</h2>
+  <ul>
+    <li><strong>Gmail</strong>, through the read-only scope <code>gmail.readonly</code>, and <strong>Outlook</strong>, through the read-only permission <code>Mail.Read</code>.</li>
+    <li>It searches only for likely bill emails (subjects such as "bill", "statement", "payment", "receipt", "renewal") and reads those messages.</li>
+    <li>It never sends, deletes, moves, labels or changes any email.</li>
+  </ul>
+
+  <h2>What is kept</h2>
+  <ul>
+    <li>Kept for each bill email: sender, subject, date, a short preview, and any amount and due date found in it.</li>
+    <li>Full email bodies are read in memory to extract those facts and are not stored.</li>
+    <li>Everything is stored on a private, encrypted server in the owner's home that is not reachable from the internet.</li>
+    <li>Sign-in tokens are kept on that same server and used only to read new bill emails.</li>
+  </ul>
+
+  <h2>What is never done</h2>
+  <ul>
+    <li>Data is not sold, shared, or transferred to anyone.</li>
+    <li>It is not used for advertising.</li>
+    <li>It is not used to train AI or machine-learning models.</li>
+    <li>No person other than the household's owner can view it.</li>
+  </ul>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>RamLedger's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Removing access and data</h2>
+  <ul>
+    <li>Any connected mailbox can be disconnected at any time, either in RamLedger or from the account itself: <a href="https://myaccount.google.com/permissions">Google account permissions</a>, or <a href="https://account.live.com/consent/Manage">Microsoft app permissions</a>.</li>
+    <li>Choosing "remove completely" for a mailbox in RamLedger deletes its sign-in token and every fact stored from it.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>Questions can be raised through <a href="https://github.com/nramprabhu">github.com/nramprabhu</a>.</p>
+
+  <footer><a href="/ledger/">RamLedger home</a></footer>
+</main>
+</body>
+</html>
